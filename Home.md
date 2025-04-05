@@ -1,1 +1,1 @@
-Welcome to the PatientBuyerHelp wiki!
+Welcome to the PatientBuyer wiki!
